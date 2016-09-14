@@ -4,6 +4,7 @@ Welcome to the QSPSaveEditor wiki!
 
 * Designations
 * [Expressions](/Pararock/QSPSaveEditor/wiki/Expressions)
+    * [Using Arrays](/Pararock/QSPSaveEditor/wiki/Using-arrays)
 * Operators
 * Functions
 * System variables
