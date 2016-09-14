@@ -3,7 +3,7 @@ Welcome to the QSPSaveEditor wiki!
 ## Operators and Functions
 
 * Designations
-* Expressions
+* [Expressions](/Pararock/QSPSaveEditor/wiki/Expressions)
 * Operators
 * Functions
 * System variables
